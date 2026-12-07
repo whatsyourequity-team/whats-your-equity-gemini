@@ -1,0 +1,12 @@
+{
+  "name": "whats-your-equity",
+  "version": "1.0.0",
+  "description": "Live, dated HELOC rates from a licensed lender's rate sheet, plus home value and home equity estimates for US homeowners.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "whats-your-equity": {
+      "httpUrl": "https://whatsyourequity.com/mcp",
+      "timeout": 30000
+    }
+  }
+}
